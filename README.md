@@ -30,11 +30,13 @@ An interactive **Streamlit** web application powered by **XGBoost** that predict
 
 ## Project Structure
 ```text
-smart-student-retention/
-├── .gitignore                      # Ignored local/environment files (venv, cache)
-├── app.py                          # Streamlit UI, validation & XGBoost inference
-├── dropout_features.joblib         # Feature column order & class labels metadata
-├── dropout_model.ubj               # Trained XGBoost model
-├── README.md                       # Project documentation
-├── requirements.txt                # Python dependencies
-└── student_dropout_training.py     # Model training & evaluation script
+student-dropout-predictor/
+├── .gitignore
+├── app.py
+├── README.md
+├── requirements.txt
+├── Model/
+│   ├── dropout_features.joblib
+│   └── dropout_model.ubj
+└── Training/
+    └── student_dropout_retention_prediction.py
