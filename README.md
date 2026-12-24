@@ -7,7 +7,7 @@
 
 An interactive **Streamlit** web application powered by **XGBoost** that predicts the most likely **final academic outcome** (`Dropout`, `Enrolled`, or `Graduate`) based on a student's fee status, enrollment profile, and first-semester performance.
 
-## Live Demo https://student-retention-early-warning.streamlit.app/
+## Live Demo - https://student-retention-early-warning.streamlit.app/
 
 ## Key Features
 - **Real-Time Outcome Prediction:** Shows the predicted final outcome along with probability bars for `Dropout`, `Enrolled`, and `Graduate`.
